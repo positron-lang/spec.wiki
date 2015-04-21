@@ -22,9 +22,3 @@ Later, when our programmers had taken responsibility for software that affects w
     A Positron feature must be obvious in what it does, as well how it's used, with little or no need for external references. When in doubt, <a href="http://en.wikipedia.org/wiki/KISS_principle">keep it simple</a> and <a href="http://en.wikipedia.org/wiki/Don%27t_repeat_yourself">don't repeat yourself</a>.
   </li>
 </ol>
-
-
-Index
------
-
-* TODO: links
