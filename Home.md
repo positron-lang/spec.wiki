@@ -1,7 +1,7 @@
 Positron Language Specification
 ===============================
 
-TODO: intro
+_Positron is a language in development, so its specification will constantly change._
 
 Positron's Laws of Design
 -------------------------
