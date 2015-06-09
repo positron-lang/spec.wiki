@@ -31,9 +31,9 @@ Examples:
 ```ruby
 match tuple
   case ("Square" or "Rectangle", a, b) => a*b
-  case (n <= 0 or n >= 10, _) => 1
-  case (a <= 0, _) => do_something_complex()
-  case (_, b<= 0) => do_something_complex()
+  case (n <= 0 or n >= 10, _)          => 1
+  case (a <= 0, _)                     => 3
+  case (_, b<= 0)                      => 4
 end
 
 match tuple
