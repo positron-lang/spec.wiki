@@ -1,7 +1,7 @@
 Variable Binding
 ----------------
 
-There are 2 kinds of bindings: immutable (`let`) and mutable (`var`). Users can explicitly specify types or let the compiler infers them. Note that just mutable variables could be defined without an initial value (it will be some thrash).
+There are 2 kinds of bindings: immutable (`let`) and mutable (`var`). Users can explicitly specify types or let the compiler infers them. Note that just mutable variables could be defined without an initial value (it will be some thrash value).
 
 Variable binding is an expression which evaluates to its value.
 
