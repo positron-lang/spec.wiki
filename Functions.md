@@ -5,6 +5,7 @@ Functions
 * Functions doesn't have variadic parameters
 * To return a value you have to set the function's return variable
 * You can attribute a function to a variable. This variable should explicitly define the named parameters
+* Functions with no return value return an empty tuple `()`.
 
 Grammar:
 
