@@ -48,7 +48,7 @@ var ramanujan = 1729                        // mutable objects
 let theAnswer = 42                          // immutable objects
 
 var x0                                      // Error! No type declared!
-var x1: Real                                // Type Real, value `nil`
+var x1: Real                                // Type Real, value is uninitialized
 var x2 = 42                                 // Type deducted from expression (literal)
 var x4 = 42 as Real                         // Type deducted from expression (cast)
 var sum(lhs, rhs) = f                       // Function
