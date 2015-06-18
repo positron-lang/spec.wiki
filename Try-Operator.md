@@ -1,7 +1,8 @@
 Try Operator
 ------------
 
-The try operator safeguards against abnormal execution, which means saving programs that send messages to uninitialized variables.
+* The try operator safeguards against abnormal execution, which means saving programs that send messages to uninitialized variables.
+* The compiler must have enough safeguards so that sending a method to an object that doesn't respond to it may never happen, thus making the try operator not applicable.
 
 *  Grammar
 
